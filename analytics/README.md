@@ -9,6 +9,7 @@ GitHub Pages 提供主页和 /stats/。统计服务 https://wu-home-visitors-618
 推广时复制后台生成的入口链接，按活动替换 utm_campaign，按具体内容替换 utm_content。勿在推广参数中填入个人信息。以下链接用于放在对应渠道。
 
 - [X](https://warren618.github.io/?utm_source=x&utm_medium=social&utm_campaign=homepage&utm_content=profile)
+- [知乎](https://warren618.github.io/?utm_source=zhihu&utm_medium=social&utm_campaign=homepage&utm_content=profile)
 - [GitHub README](https://warren618.github.io/?utm_source=github&utm_medium=referral&utm_campaign=homepage&utm_content=readme)
 - [微信公众号](https://warren618.github.io/?utm_source=wechat&utm_medium=social&utm_campaign=homepage&utm_content=article)
 

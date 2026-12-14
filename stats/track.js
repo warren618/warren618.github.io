@@ -19,6 +19,7 @@ function label(a) {
     case 'mp.weixin.qq.com': return a.textContent.trim()
     case 'scholar.google.com': return 'Google Scholar'
     case 'x.com': return 'X'
+    case 'www.zhihu.com': return 'Zhihu'
     case 'www.linkedin.com': return 'LinkedIn'
     case 'substack.com': return 'Substack'
     case 'modelscope.cn': return 'ModelScope DevCon'

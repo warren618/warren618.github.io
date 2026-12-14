@@ -115,7 +115,7 @@ $('#csv').onclick=()=>{
   save('\ufeff'+[columns,...data.channels.map(r=>columns.map(k=>r[k]))].map(row=>row.map(quote).join(',')).join('\r\n'),'csv')
 }
 const form=$('#utm')
-const presets=[['x','social','profile'],['github','referral','readme'],['wechat','social','article'],['linkedin','social','profile'],['substack','newsletter','post'],['email','email','signature'],['conference','qr','slide'],['','','']]
+const presets=[['x','social','profile'],['zhihu','social','profile'],['github','referral','readme'],['wechat','social','article'],['linkedin','social','profile'],['substack','newsletter','post'],['email','email','signature'],['conference','qr','slide'],['','','']]
 form.oninput=()=>{
   const url=new URL('https://warren618.github.io/')
   for(const [k,v] of new FormData(form)) if(k!=='preset' && v.trim()) url.searchParams.set('utm_'+k,v.trim().slice(0,80))
