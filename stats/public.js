@@ -11,7 +11,9 @@ async function load(){
     const {dots,totals,countries}=await res.json()
     const {pv,uv,countries:count,since}=totals[0]
     draw(chart,dots)
-    summary.innerHTML='<strong>'+fmt(uv)+'</strong> visitors &nbsp; · &nbsp; <strong>'+fmt(pv)+'</strong> views &nbsp; · &nbsp; <strong>'+fmt(count)+'</strong> countries / regions'
+    const metric=(n,singular,plural)=>'<strong>'+fmt(n)+'</strong> '+(n===1?singular:plural)
+    summary.innerHTML=[metric(uv,'visitor','visitors'),metric(pv,'view','views'),
+      metric(count,'country / region','countries / regions')].join(' &nbsp; · &nbsp; ')
     if(list){
       document.querySelector('#since').textContent=since?'Since '+new Date(since*1000).toLocaleDateString('en-GB',{month:'short',day:'numeric',year:'numeric'}):'No visits recorded yet'
       list.replaceChildren()
@@ -27,7 +29,10 @@ async function load(){
     }
   } catch {summary.textContent='Visitor statistics temporarily unavailable.'}
 }
-if(list) load()
+if(list) {
+  load()
+  setInterval(()=>{if(!document.hidden) load()},60000)
+}
 else {
   const observer=new IntersectionObserver(entries=>{
     if(entries[0].isIntersecting){ observer.disconnect();load() }
