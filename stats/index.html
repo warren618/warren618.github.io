@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visitors · Haozhe Wu</title>
+<link rel="stylesheet" href="map.css">
+<style>
+body{margin:5vh auto;padding:0 5vw;font:16px/1.55 Georgia,serif;color:#16344c;max-width:900px}
+a{color:#483d8b;text-decoration:none}a:hover{text-decoration:underline}
+h1{margin:28px 0 12px}h2{font-size:21px}
+ul{list-style:none;padding:0;columns:2;column-gap:42px}
+li{break-inside:avoid;display:flex;justify-content:space-between;padding:6px 10px;margin-bottom:5px;background:linear-gradient(to right,#e6f1f8 var(--size),transparent var(--size))}
+small{color:#52667a;display:block;margin-top:28px}
+@media(max-width:600px){ul{columns:1}}
+</style>
+<a href="../">← Haozhe Wu</a>
+<h1>Visitors</h1>
+<div class="chart"></div>
+<div class="caption"><span id="summary" aria-live="polite">Loading…</span><span id="since"></span></div>
+<h2>Views by country or region</h2><ul id="countries"></ul>
+<small>Each red dot represents page views in an approximate 2° grid cell. Unlocated visits count toward totals only. The map shows up to 3,000 locations. Geography from Cloudflare · Map by <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</small>
+<small>Homepage analytics use a keyed hash of network address and browser information to estimate visitors. Shared networks and changing devices affect this estimate. The database stores no raw IP addresses. It records approximate location, device type, referring domain, campaign tags, link clicks, reading time and scroll depth. No tracking cookies. Enable Do Not Track or Global Privacy Control to opt out.</small>
+<script type="module" src="public.js"></script></html>

@@ -1,0 +1,9 @@
+{
+  "name":"wu-home-visitors-618",
+  "main":"worker.js",
+  "compatibility_date":"2026-06-01",
+  "workers_dev":true,
+  "preview_urls":false,
+  "assets":{"directory":"./dist","not_found_handling":"none"},
+  "d1_databases":[{"binding":"DB","database_name":"wu-home-visitors","database_id":"c868f569-652f-4808-a026-03eeb847fc94"}]
+}

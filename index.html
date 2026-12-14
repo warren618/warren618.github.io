@@ -6,6 +6,9 @@
     <meta content="IE=edge" http-equiv="X-UA-Compatible">
     <title>Haozhe Wu's Homepage</title>
     <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="stats/map.css">
+    <script type="module" src="stats/track.js"></script>
+    <script type="module" src="stats/public.js"></script>
 </head>
 
 <body>
@@ -599,7 +602,12 @@
                 </table>
 
 
-                <br><br>
+                <section id="visitors" class="atlas">
+                    <h2>Visitors</h2>
+                    <div class="chart"></div>
+                    <div class="caption"><span id="summary" aria-live="polite">Loading visitor map…</span>
+                    <a href="stats/">View statistics ↗</a></div>
+                </section>
                 <p style="font-size:12px;color:#999;">Last update: 6 Dec 2026. Webpage template borrows from <a href="http://staff.ustc.edu.cn/~hexn/">Prof. Xiangnan He</a>.</p>
 
             </div>

@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.65 system-ui;color:#173349;background:#fff}
+header,nav,#metrics{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header{padding:18px max(5%,calc(50% - 580px));background:#102e47;color:#ecf5fa}
+a{font:bold 24px Georgia;color:white;text-decoration:none;border-right:1px solid #527189;padding-right:16px}
+#status{margin-left:auto;color:#d4e5f2}
+main{width:min(1160px,90%);margin:28px auto}
+button,input,select{font:inherit;background:white;border:1px solid #bfd1de;border-radius:5px;padding:6px 12px;color:inherit;max-width:100%}
+button,select{cursor:pointer}
+button:hover,#utm button,#login button{background:#184869;color:white}
+#period{margin-right:auto}
+#metrics{margin:24px 0 8px;justify-content:space-between;gap:14px;background:#f3f8fb;padding:22px 3%}
+#metrics b{display:block;font:30px Georgia;margin-top:4px;color:#102e47}
+#metrics div{font-size:13px;color:#50667a}
+h2{font-size:19px;margin:30px 0 14px}
+h2 small,footer{color:#546d80;font:13px/1.7 system-ui}
+h2 select{float:right;font-size:13px;font-weight:400}
+.spread,#ranks,#utm{display:grid;gap:0 32px;grid-template-columns:2fr 1fr}
+.spread>div,#ranks>div{min-width:0}
+#ranks,#utm{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rows{max-height:285px;overflow:auto}
+.rows div{margin-bottom:5px;padding:5px 9px;background:linear-gradient(to right,#e5f1f8 var(--w),transparent var(--w));overflow-wrap:anywhere;display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.rows b{font-weight:500;font-variant-numeric:tabular-nums}
+#trend svg{width:100%;display:block}
+#trend,.scroll,#heat{overflow:auto}
+#trend svg{min-width:620px}
+h2 small{margin-left:10px}h2 small span{color:#c23535}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap}
+td,th{padding:9px;border-bottom:1px solid #e2ecf2}
+:is(th,td):nth-child(-n+3){text-align:left}
+th{position:sticky;top:0;background:#eff6fa}
+.scroll{max-height:350px}
+#heat{display:grid;grid-template-columns:32px repeat(24,minmax(18px,1fr));gap:3px;font-size:12px;text-align:center}
+#heat i{height:22px;border-radius:2px}
+#utm{gap:12px;padding:18px;background:#f0f6fa}
+#utm input,#utm select{display:block;width:100%}
+output{grid-column:1/-1;overflow-wrap:anywhere;font-family:monospace}
+footer{margin:26px 0}
+@media(max-width:780px){.spread,#ranks{grid-template-columns:1fr}#utm{grid-template-columns:1fr 1fr}#metrics div{width:29%}#metrics b{font-size:21px}nav{gap:6px}button,select{font-size:13px;padding:6px}#status{margin:0}header{font-size:13px}a{font-size:19px}h2 small{display:block;margin:0}}

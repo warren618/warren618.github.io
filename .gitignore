@@ -5,3 +5,11 @@
 
 # Public English CV linked from the homepage
 !/files/Haozhe_Wu_CV.pdf
+
+/analytics/node_modules/
+/analytics/data/
+/analytics/.env
+
+/analytics/.wrangler/
+/analytics/.dev.vars
+/analytics/dist/
