@@ -7,7 +7,8 @@
       "知乎": "https://zhuanlan.zhihu.com/p/2115961485889386480",
       "X": "https://x.com/Warren_Wu1/status/2132799839834698141",
       "公众号": "https://mp.weixin.qq.com/s/U10AUvfgrj2ilgYHkrLyow"
-    }
+    },
+    "featured": "知乎"
   },
   {
     "title": "Objection! 异议！",
@@ -36,7 +37,8 @@
     },
     "aliases": [
       "Bitcoin, Then and Now: Born in a Bailout, Boxed In by Rate Hikes"
-    ]
+    ],
+    "featured": "公众号"
   },
   {
     "title": "五大巨头的估值，还要看旧设备能赚多久",

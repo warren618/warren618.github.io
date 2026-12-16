@@ -250,3 +250,34 @@ A.thumbnail:hover {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
+
+.snapshot {
+    color: #435769;
+    white-space: nowrap;
+}
+
+.more-items {
+    width: 780px;
+    max-width: 100%;
+    margin: -8px 0 14px;
+    font-size: 13px;
+    clear: both;
+}
+
+.more-items summary {
+    width: fit-content;
+    padding: 4px 10px;
+    color: #483D8B;
+    cursor: pointer;
+}
+
+.more-items summary:hover,
+.more-items summary:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.more-items:not([open]) > summary > span:last-child,
+.more-items[open] > summary > span:first-child {
+    display: none;
+}

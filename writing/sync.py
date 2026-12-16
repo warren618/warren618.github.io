@@ -161,14 +161,14 @@ def local_editions(rows, library):
                     attach(matches[0], platform, url)
 
 
-def render(rows):
-    """Generate one static list, preserving the rest of the page."""
-    index(rows)
+def article_list(rows):
+    """Render the same title, topic and edition links in both parts of the list."""
     lines = ['<ul class="writing" lang="zh-CN">']
     for row in rows:
         topic, title, summary = (html.escape(row[k]) for k in ("topic", "title", "summary"))
         editions = [(p, row["links"][p]) for p in URLS if p in row["links"]]
-        platform, url = editions[0]
+        platform = row.get("featured") or editions[0][0]
+        url = row["links"][platform]
         lines.extend([
             f'    <li data-topic="{topic}">',
             '        <div>',
@@ -181,7 +181,25 @@ def render(rows):
             lines.append(f'            <a href="{url}" data-edition="{platform}" '
                          f'aria-label="{title} · {platform}">{platform}</a>')
         lines.extend(['        </span>', '    </li>'])
-    return indent("\n".join(lines + ["</ul>"]), " " * 12)
+    return "\n".join(lines + ["</ul>"])
+
+
+def render(rows):
+    """Keep the chosen articles visible even when new posts arrive."""
+    index(rows)
+    featured = [row for row in rows if row.get("featured")] or rows[:2]
+    rest = [row for row in rows if row not in featured]
+    parts = [article_list(featured)]
+    if rest:
+        label = "article" if len(rest) == 1 else "articles"
+        parts.extend([
+            '<details class="more-items">',
+            f'    <summary><span>Show {len(rest)} more {label}</span>'
+            '<span>Show fewer articles</span></summary>',
+            indent(article_list(rest), " " * 4),
+            '</details>',
+        ])
+    return indent("\n".join(parts), " " * 12)
 
 
 def main():
