@@ -205,3 +205,48 @@ A.thumbnail:hover {
 }
 
 
+.writing {
+    width: 780px;
+    max-width: 100%;
+    margin-bottom: 14px;
+    background: #f6fbfe;
+    font-size: 13px;
+    list-style: none;
+    padding: 0;
+    margin-top: 0;
+}
+
+.writing li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    padding: 9px 10px;
+}
+
+.writing li + li {
+    border-top: 1px solid #e2eff9;
+}
+
+.writing .summary {
+    color: #435769;
+    line-height: 1.65;
+}
+
+.writing .topic {
+    font-weight: bold;
+    color: #0a2245;
+    margin-right: 10px;
+}
+
+.writing .editions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 14px;
+}
+
+.writing a:hover, .writing a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}

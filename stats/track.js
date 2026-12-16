@@ -42,7 +42,10 @@ function start(){
   function click(e){
     const a=e.target.closest('a[href]')
     if(!a || (e.type==='auxclick' && e.button!==1)) return
-    ready.then(()=>send('click',{target:label(a),section:a.dataset.area}))
+    const article = a.closest('.writing li')
+    const target = article ? article.querySelector('.title').textContent.trim() : label(a)
+    const section = article ? ['Articles', article.dataset.topic, a.dataset.edition].join(' · ') : a.dataset.area
+    ready.then(()=>send('click',{target,section}))
   }
   for(const type of ['click','auxclick']) document.addEventListener(type,click,true)
   let since=performance.now(),elapsed=0,depth=0,visible=!document.hidden

@@ -1,0 +1,98 @@
+[
+  {
+    "title": "我想给小时候的自己做一款游戏",
+    "topic": "教育",
+    "summary": "如果小时候在游戏里买地盖房得用英语讨价还价，我会怎么学英语？",
+    "links": {
+      "知乎": "https://zhuanlan.zhihu.com/p/2115961485889386480",
+      "X": "https://x.com/Warren_Wu1/status/2132799839834698141",
+      "公众号": "https://mp.weixin.qq.com/s/U10AUvfgrj2ilgYHkrLyow"
+    }
+  },
+  {
+    "title": "Objection! 异议！",
+    "topic": "AI",
+    "summary": "用 Game-Anything 做一场模拟庭审，让玩家练习何时该打断证人。",
+    "links": {
+      "知乎": "https://zhuanlan.zhihu.com/p/2115928886945043761"
+    }
+  },
+  {
+    "title": "Game-Anything",
+    "topic": "AI",
+    "summary": "把想学的知识说给 AI 听，让它做出一款可以直接玩的游戏。",
+    "links": {
+      "知乎": "https://zhuanlan.zhihu.com/p/2115926590462879330"
+    }
+  },
+  {
+    "title": "比特币的前世今生：生于救市，困于加息",
+    "topic": "金融",
+    "summary": "从两盒披萨到现货 ETF，回看美元松紧如何影响比特币的涨跌。",
+    "links": {
+      "Substack 中文": "https://wonmacro.substack.com/p/f72",
+      "Substack EN": "https://wonmacro.substack.com/p/bitcoin-then-and-now-born-in-a-bailout",
+      "公众号": "https://mp.weixin.qq.com/s/s_J9pfLxMoXvuGQPDmdUsQ"
+    },
+    "aliases": [
+      "Bitcoin, Then and Now: Born in a Bailout, Boxed In by Rate Hikes"
+    ]
+  },
+  {
+    "title": "五大巨头的估值，还要看旧设备能赚多久",
+    "topic": "金融",
+    "summary": "如果 GPU 从四年一换变成八年一换，五家科技公司的估值会差多少？",
+    "links": {
+      "Substack 中文": "https://wonmacro.substack.com/p/ad5",
+      "Substack EN": "https://wonmacro.substack.com/p/ai-hardware-value"
+    },
+    "aliases": [
+      "Big Tech’s AI Valuations Also Depend on What Older Hardware Earns"
+    ]
+  },
+  {
+    "title": "Anthropic上市：六个月的模型，二十年的账单",
+    "topic": "金融",
+    "summary": "模型几个月就换代，算力合同却签了二十年。这笔账该怎么估？",
+    "aliases": [
+      "六个月的模型，二十年的账单——论Anthropic的期限错配、循环融资与上市定价",
+      "Anthropic’s IPO: Six-Month Models, Twenty-Year Bills"
+    ],
+    "links": {
+      "公众号": "https://mp.weixin.qq.com/s/CzjmpXPJIPYLfvhWL9Jm6g",
+      "Substack 中文": "https://wonmacro.substack.com/p/anthropic",
+      "Substack EN": "https://wonmacro.substack.com/p/six-month-models-twenty-year-bills"
+    }
+  },
+  {
+    "title": "AI 扩张，正在吃掉巨头的现金流",
+    "topic": "金融",
+    "summary": "对照五家科技公司的账本，看谁能靠经营现金流付清设备款，谁还得融资。",
+    "links": {
+      "Substack 中文": "https://wonmacro.substack.com/p/ai",
+      "Substack EN": "https://wonmacro.substack.com/p/the-ai-buildout-is-consuming-big"
+    },
+    "aliases": [
+      "The AI Buildout Is Consuming Big Tech’s Cash Flow"
+    ]
+  },
+  {
+    "title": "Video Agent 盛行的今天，我们还能做些什么？",
+    "topic": "个人思考",
+    "summary": "从大学时和朋友一起拍片说起，当 AI 能替我剪辑，我还想亲自拍下什么？",
+    "aliases": [
+      "当video agent横行，我们还能做什么？"
+    ],
+    "links": {
+      "公众号": "https://mp.weixin.qq.com/s/pEKn_AIBx-E748AyIp7njQ"
+    }
+  },
+  {
+    "title": "AI时代下的大学教育",
+    "topic": "教育",
+    "summary": "当学生可以随时向 AI 提问，大学还能教给我们什么？",
+    "links": {
+      "公众号": "https://mp.weixin.qq.com/s/JIzaj99SEr0IxC97GSfxQw"
+    }
+  }
+]
