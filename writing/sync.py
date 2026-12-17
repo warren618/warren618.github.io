@@ -15,7 +15,9 @@ CATALOG = HERE / "articles.json"
 PAGE = HERE.parent / "index.html"
 LIBRARY = Path.home() / "Documents/社交矩阵/10-内容库"
 CLI = Path.home() / "Library/Application Support/zhihu-cli/current/zhihu-cli"
-SUB = r"https://wonmacro\.substack\.com/p/[\w-]+"
+SUB = r"https://haozhewu\.substack\.com/p/[\w-]+"
+# Posts written before the rename still link their translations through the old host.
+OLD_SUB = "https://wonmacro.substack.com/"
 URLS = {
     "知乎": r"https://zhuanlan\.zhihu\.com/p/\d+",
     "公众号": r"https://mp\.weixin\.qq\.com/s/[\w-]+",
@@ -57,21 +59,27 @@ def attach(row, platform, url):
         row["links"][platform] = url
 
 
+def canon(url):
+    """Drop the query string and move old-host links to the current host."""
+    url = url.split("?")[0]
+    return "https://haozhewu.substack.com/" + url[len(OLD_SUB):] if url.startswith(OLD_SUB) else url
+
+
 def substack(xml):
     """Pair editions only if a translation link points to another live feed entry."""
     posts = {}
     for item in ET.fromstring(xml).findall("./channel/item"):
-        url = item.findtext("link", "").split("?")[0]
+        url = canon(item.findtext("link", ""))
         title = item.findtext("title", "").strip()
         if re.fullmatch(SUB, url) and title:
             body = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "")
             posts[url] = (title, html.unescape(body[:2000]))
     if not posts:
-        raise ValueError("No Monsoon Markets posts found")
+        raise ValueError("No Substack posts found")
     pairs = {}
     for url, (_, body) in posts.items():
         for target, label in re.findall(r'<a [^>]*href="([^"]+)"[^>]*>([^<]+)</a>', body):
-            target = target.split("?")[0]
+            target = canon(target)
             if target not in posts or target == url:
                 continue
             if not re.fullmatch(r"Read (in English|the English edition)|阅读中文版", label.strip(), re.I):
@@ -212,7 +220,7 @@ def main():
     rows = json.loads(original)
     if args.sync:
         xml = subprocess.check_output(["curl", "--compressed", "-fsSL", "--max-time", "60",
-                                       "--retry", "1", "https://wonmacro.substack.com/feed"])
+                                       "--retry", "1", "https://haozhewu.substack.com/feed"])
         pending = merge(rows, [*substack(xml), *zhihu()])
         local_editions(rows, LIBRARY)
         for group in pending:

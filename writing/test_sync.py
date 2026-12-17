@@ -25,14 +25,14 @@ class WritingTest(unittest.TestCase):
             sync.index([dict(self.row, links={"X": "https://x.com/compose/articles/edit/123"})])
 
     def test_translation_does_not_merge_related_articles(self):
-        prefix = "https://wonmacro.substack.com/p/"
+        prefix = "https://haozhewu.substack.com/p/"
         xml = """<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
         <item><title>AI教育</title><link>{0}zh</link><content:encoded><![CDATA[
-        <a href="{0}en">Read in English</a><a href="{0}one">第一期</a>
+        <a href="{1}en?r=1">Read in English</a><a href="{0}one">第一期</a>
         ]]></content:encoded></item>
         <item><title>Teaching</title><link>{0}en</link></item>
         <item><title>Part One</title><link>{0}one</link></item>
-        </channel></rss>""".format(prefix)
+        </channel></rss>""".format(prefix, "https://wonmacro.substack.com/p/")
         groups = list(sync.substack(xml))
         for _ in range(2):
             pending = sync.merge([self.row], groups)
